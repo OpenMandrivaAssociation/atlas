@@ -167,13 +167,13 @@ fi
 #%ifarch %{arm}
 #%patch2 -p0 -b .arm
 #%endif
-%patch3 -p1 -b .melf
-%patch4 -p1 -b .thrott
-%patch5 -p2 -b .sharedlib
-%patch8 -p1 -b .genparse
-%patch9 -p1 -b .unbundle
-%patch10 -p1
-%patch11 -p1
+%patch 3 -p1 -b .melf
+%patch 4 -p1 -b .thrott
+%patch 5 -p2 -b .sharedlib
+%patch 8 -p1 -b .genparse
+%patch 9 -p1 -b .unbundle
+%patch 10 -p1
+%patch 11 -p1
 
 cp %{SOURCE1} CONFIG/ARCHS/
 cp %{SOURCE3} doc
